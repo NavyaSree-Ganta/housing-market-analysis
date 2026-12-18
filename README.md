@@ -2,9 +2,11 @@
 
 ## Project Overview
 
-This project presents an interactive Housing Market Analysis dashboard developed using Microsoft Power BI as part of a guided hands-on learning project.
+This project presents an interactive Housing Market Analysis dashboard developed using Microsoft Power BI. The dashboard analyzes housing sales data to identify trends and patterns in property prices over time.
 
-The dashboard explores property prices, regional sales performance, sales growth, and house type characteristics to understand different aspects of the housing market.
+It focuses on analyzing median sales prices, year-over-year price comparisons, and housing market trends to provide insights into changes in property values across different periods.
+
+The project uses DAX measures and data visualization techniques to explore housing market performance and support data-driven analysis.
 
 ## Dashboard Pages
 
@@ -47,5 +49,3 @@ The dashboard explores property prices, regional sales performance, sales growth
 - Housing Market Analysis PDF
 - Dashboard screenshots
 
-## Note
-This is a guided learning project that helped strengthen my understanding of Power BI dashboard development, housing market analysis, data visualization, and interactive reporting. Dashboard layouts and visual formatting were customized as part of the learning process.
